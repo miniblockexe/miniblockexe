@@ -1,0 +1,12 @@
+{
+ "username":"miniblockexe","name":"TRAN TAM",
+ "role":"Full stack developer focused on .NET and Angular","location":"Da Lat, Vietnam",
+ "about":[["building Social, a real-time social network","today"],["going deeper into full stack .NET and Angular","this week"],["started Health+, a personal health PWA","June 2026"],["started TalkT, a real-time chat app","July 2025"]],
+ "stack":["C#","TypeScript","JavaScript","Python","Java","Kotlin","ASP.NET Core","NestJS","Angular","SignalR","EF Core","SQL Server","PostgreSQL","Docker","Cloudflare","Git"],
+ "projects":[
+  ["Social_Frontend","https://github.com/miniblockexe/Social_Frontend","Angular 17 frontend of a real-time social network PWA.","TypeScript",["Angular","PWA"]],
+  ["SocialApp","https://github.com/miniblockexe/SocialApp","ASP.NET Core 8 backend with SignalR chat and WebRTC calls.","C#",["SignalR","WebRTC"]],
+  ["DuAnNhaXinh","https://github.com/miniblockexe/DuAnNhaXinh","Furniture e-commerce site with an admin dashboard.","C#",["ASP.NET Core MVC","SQL Server"]],
+  ["Spa_Barber","https://github.com/miniblockexe/Spa_Barber","Android app for a spa and barber shop.","Kotlin",["Android","Gradle"]]],
+ "links":[["Gmail","mailto:trantamttkmini@gmail.com"],["TikTok","https://www.tiktok.com/@miniblock112"],["Facebook","https://www.facebook.com/share/1d2wSJBV3f/"],["GitHub","https://github.com/miniblockexe"],["LinkedIn","https://www.linkedin.com/in/tr%E1%BA%A7n-t%C3%A2m-535621424"]]
+}
